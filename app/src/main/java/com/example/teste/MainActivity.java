@@ -17,9 +17,7 @@ import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
 
-    private ImageView imageViewFoto;
-    private Button btnTirarFoto;
-    private ActivityResultLauncher<Intent> cameraLauncher;
+
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
