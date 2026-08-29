@@ -43,6 +43,9 @@ public class MainActivity extends AppCompatActivity {
                 }
         );
 
+
+        String name;
+
         // Clique para abrir a câmera
         btnTirarFoto.setOnClickListener(v -> {
             Intent takePictureIntent = new Intent(MediaStore.ACTION_IMAGE_CAPTURE);
